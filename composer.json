@@ -1,0 +1,31 @@
+{
+    "name": "flytachi/winter-s4w-api",
+    "description": "S4W file storage API client for the Winter framework — upload, list, fetch, delete and private streaming proxy.",
+    "type": "library",
+    "license": "MIT",
+    "keywords": ["winter", "s4w", "api", "client", "file-storage", "upload", "streaming"],
+    "homepage": "https://winterframe.net",
+    "support": {
+        "source": "https://github.com/flytachi/winter-s4w-api",
+        "docs": "https://winterframe.net/docs/s4w-api"
+    },
+    "autoload": {
+        "psr-4": {
+            "Flytachi\\Winter\\S4w\\": "src/"
+        }
+    },
+    "require": {
+        "php": ">=8.4",
+        "flytachi/winter-cast": "^1.0",
+        "ext-curl": "*"
+    },
+    "require-dev": {
+        "squizlabs/php_codesniffer": "@stable"
+    },
+    "authors": [
+        {
+            "name": "Flytachi",
+            "email": "jasur.rakhmatov03@gmail.com"
+        }
+    ]
+}
